@@ -1,0 +1,7 @@
+*.pem
+*.key
+keys/
+store.json
+*.lic
+.env
+__pycache__/
